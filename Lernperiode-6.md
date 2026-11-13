@@ -45,5 +45,7 @@ Heute möchte ich
 
 
 ## 06.11.2026
-
+Heute möchte ich
+- [ ] weitere Tests mit APIs durchführen
+- [ ] eine API für meine App finden
 ## Reflexion
