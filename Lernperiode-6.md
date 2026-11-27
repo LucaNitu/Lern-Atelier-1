@@ -49,3 +49,9 @@ Heute möchte ich
 - [ ] weitere Tests mit APIs durchführen
 - [ ] eine API für meine App finden
 ## Reflexion
+
+
+## 13.11.2026 und 20.11.2026
+Ich habe am Modul 346 gearbeitet, um mich für die LB vorzubereiten.
+
+## 27.11.2026
