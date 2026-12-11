@@ -38,20 +38,21 @@ Ich habe heute die letzten Aufgaben des M322 Moduls bearbeitet und angefangen mi
 
 ## 30.10.2026
 Heute möchte ich
-- [ ] mich darüber informieren, wie APIs funktionieren und wie ich sie einsetzen könnte
-- [ ] Tests mit den gelernten Kenntnissen durchführen
+- [x] mich darüber informieren, wie APIs funktionieren und wie ich sie einsetzen könnte
+- [x] Tests mit den gelernten Kenntnissen durchführen
 
 ## Reflexion
-
+Ich habe mir schon ein Paar Gedanken gemacht, von wie ich APIs einsetzen könnte aber es sind noch mehr Fragen entstanden.
+(Und soll ich vielleicht einfach eine Datenbank nutzen?)
 
 ## 06.11.2026
 Heute möchte ich
-- [ ] weitere Tests mit APIs durchführen
+- [x] weitere Tests mit APIs durchführen
 - [ ] eine API für meine App finden
 ## Reflexion
+Ich habe mich heute vor allem auf API-Tests konzentriert, da ich mir immer noch unsicher bin, wie ich sie einsetzen soll und ob ich sie überhaupt einsetzen sollte.
 
+## 13.11.2026 20.11.2026 27.11.2026 und 04.12.2026
+Ich habe am Modul 346 gearbeitet, um mich für die LB vorzubereiten/an der LB gearbeitet.
 
-## 13.11.2026 und 20.11.2026
-Ich habe am Modul 346 gearbeitet, um mich für die LB vorzubereiten.
-
-## 27.11.2026
+## 11.12.2026
