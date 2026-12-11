@@ -30,7 +30,7 @@ voranzukommen. Wenn am Ende noch etwas Zeit bleibt, werde ich zusätzlich mit de
 
 ## Reflexion 15.08.25
 Heute habe ich gut gearbeitet und war mit meiner Leistung sehr zufrieden. Ich konnte die heutige Aufgabe im Modul „IMS-Lernatelier“ rechtzeitig
-abschließen und hatte sogar noch genug Zeit, um eine bereits
+abschliessen und hatte sogar noch genug Zeit, um eine bereits
 begonnene Arbeit fertigzustellen. Dabei habe ich aber gedacht, dass ich vielleicht etwas schneller hätte arbeiten können. Zusätzlich habe ich mich entschieden,
 auch an den Modulen 319 und 431 weiterzumachen, um
 meine Zeit sinnvoll zu nutzen und meinen Lernfortschritt zu fördern. Insgesamt war es ein produktiver Tag, der mich motiviert, weiterhin engagiert und zielstrebig
@@ -66,19 +66,19 @@ Heute möchte ich am Modul 319 arbeiten und die Mission, die ich diese Woche beg
 Mein Ziel ist es, die Aufgabe ganz alleine zu
 lösen, ohne externe Hilfe zu benutzen. Ich möchte so meine Fähigkeiten verbessern und selbstständig arbeiten. Es ist eine Herausforderung, aber ich bin motiviert,
 sie zu meistern und die Mission erfolgreich
-abzuschließen.
+abzuschliessen.
 
 ## Reflexion 05.09.25
 Heute ist es mir gelungen, die Mission zu beenden und das Programm zu schreiben. Trotzdem bin ich nicht ganz zufrieden, weil ich finde, dass ich viel mehr Zeit als
 nötig dafür gebraucht habe und insgesamt zu
-langsam war. Ich hatte Schwierigkeiten, einige Aufgaben alleine zu lösen. Außerdem hätte ich es ohne die Hilfe der PowerPoint-Präsentationen nicht geschafft.
+langsam war. Ich hatte Schwierigkeiten, einige Aufgaben alleine zu lösen. Ausserdem hätte ich es ohne die Hilfe der PowerPoint-Präsentationen nicht geschafft.
 Das zeigt mir, dass ich noch mehr üben und mich
 besser vorbereiten muss, um effizienter zu arbeiten. Trotzdem bin ich froh, die Mission abgeschlossen zu haben, und nehme mir vor, beim nächsten Mal schneller und
 selbstständiger zu sein.
 
 ## Planung 12.09.25
 Heute möchte ich mit dem Cheat-Sheet für die Informatikprüfung im Modul 319 anfangen. Ich will alle wichtigen Punkte aufschreiben, damit ich gut lernen kann.
-Außerdem möchte ich mit der Mission 7 im gleichen
+Ausserdem möchte ich mit der Mission 7 im gleichen
 Modul weitermachen. So kann ich besser vorbereitet sein und meine Aufgaben rechtzeitig erledigen.
 
 ## Reflexion 12.09.25
