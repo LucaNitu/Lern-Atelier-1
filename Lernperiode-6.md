@@ -49,6 +49,7 @@ Ich habe mir schon ein Paar Gedanken gemacht, von wie ich APIs einsetzen könnte
 Heute möchte ich
 - [x] weitere Tests mit APIs durchführen
 - [ ] eine API für meine App finden
+
 ## Reflexion
 Ich habe mich heute vor allem auf API-Tests konzentriert, da ich mir immer noch unsicher bin, wie ich sie einsetzen soll und ob ich sie überhaupt einsetzen sollte.
 
@@ -56,3 +57,16 @@ Ich habe mich heute vor allem auf API-Tests konzentriert, da ich mir immer noch 
 Ich habe am Modul 346 gearbeitet, um mich für die LB vorzubereiten/an der LB gearbeitet.
 
 ## 11.12.2026
+Heute möchte ich
+- [ ] mein GitHub-Repository aufräumen und die Inhalte besser strukturieren, damit alles einheitlicher und übersichtlicher wirkt.
+
+## Reflexion
+Die meisten Anpassungen waren sprachliche Korrekturen. Ich werde die restlichen Änderungen beim nächsten Mal fertigstellen.
+
+## 18.12.2026
+Heute möchte ich
+- [ ] mein GitHub-Repository aufräumen und die Inhalte besser strukturieren, damit alles einheitlicher und übersichtlicher wirkt.
+
+## Reflexion
+
+## Lernperioden-Reflexion
